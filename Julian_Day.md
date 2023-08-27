@@ -8,13 +8,32 @@ Ngày Julian (**Julian Day number** or Julian Day or JD for short) là số ngà
 
 > Note: Lưu ý là năm -4712 là năm 4713 trước công nguyên (4713. B.C.)
 
-## Cách tính JD
+## Cách tính
 
 Cách tính sau đúng với cả năm âm và năm dương. Ở chiều ngược lại, JD âm là không hợp lệ.
+
+> Note: Các thư viện Date mặc định của ngôn ngữ lập trình **luôn chỉ làm việc trên hệ lịch Gregorian**. Vì vậy nó vẫn có những ngày mà thực tế không tồn tại như đã nói ở trên. Điều đó dẫn đến, dù một ngày có ở trong lịch Gregorian hay Julian thì nó vẫn hiện thị ở lịch Gregorian. Hơn nữa, cách năm nhuận cũng chỉ tuân theo một quy tắc được định nghĩa trong lịch Gregorian mà thôi.
 
 ### Cách tính JD từ ngày dương lịch
 
 Ref p.61. in Astronomical Algorithms.
+
+### Cách tính ngày dương lịch từ JD
+
+Ref p.63 in Astronomical Algorithms.
+
+### Cách tính thứ trong tuần
+
+Ref p.65 in Astronomical Algorithms.
+
+### Cách tính ngày trong năm
+
+Ref p.65 in Astronomical Algorithms.
+
+### Time interval in days
+
+Ref p.64 in Astronomical Algorithms.
+Là số ngày giữa 2 thời điểm được cho.
 
 ## Modified Julian Day
 

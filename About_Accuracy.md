@@ -32,7 +32,7 @@ Có hai hình thức để biểu diến số trong máy tính: **BCD Binary Cod
 Nhìn chung thì Binary được cài đặt trong máy tính hiện nay hoạt động nhanh hơn nhưng thiếu sự chính xác hơn so với BCD.
 
 Sự sắp xếp các phép toán cũng ảnh hưởng đến sự chính xác. Ví dụ
-$$2 + 0.2 + 0.2 + 0.2 + 0.2 + 0.2 - 3 = 8,88.10^16$$
+$$2 + 0.2 + 0.2 + 0.2 + 0.2 + 0.2 - 3 = 8,88.10^{16}$$
 Nhưng trong cùng máy tính đó:
 $$0.2 + 0.2 + 0.2 + 0.2 + 0.2 +2 - 3 = 0$$
 
